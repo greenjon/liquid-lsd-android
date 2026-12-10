@@ -16,7 +16,7 @@ Binaries: https://github.com/greenjon/liquid-lsd-android/releases/download/v%v/l
 Builds:
   - versionName: 0.1.2
     versionCode: 3
-    commit: TBD-after-release
+    commit: 6f5f6b0ca2273a3fe17775c64df5af5a6f0857f0
     subdir: app
     gradle:
       - yes
