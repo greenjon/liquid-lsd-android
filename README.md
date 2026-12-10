@@ -5,6 +5,14 @@ spaz.org/tv and the picture in the Spaz Radio app), driven by your phone's micro
 playing, with control over scenes, effects and backgrounds. It follows live broadcasts from the Liquid LSD desktop
 app. Think of it as the desktop app's player: it shows what the desktop makes, it doesn't edit it.
 
+<p>
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" width="160" alt="A red kaleidoscope scene">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" width="160" alt="Girih stars over a cube pattern">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" width="160" alt="The scene controls">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" width="160" alt="The audio controls">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" width="160" alt="A fractal scene">
+</p>
+
 App ID `lsd.liquid`, Kotlin + Jetpack Compose, Android 10 (API 29) and later.
 
 ## How it is put together
@@ -37,12 +45,20 @@ Without hardware: `adb shell settings put global overlay_display_devices 1920x10
 `./gradlew assembleDebug`, tests `./gradlew testDebugUnitTest`. The plan this app follows is in liquid-lsd's
 `.planning/vj-app-plan.md`.
 
+## Install
+
+Download the APK from [GitHub releases](https://github.com/greenjon/liquid-lsd-android/releases) (F-Droid listing
+pending review). Both are signed with the same key, so either one updates the other.
+
 ## Releases
 
 `scripts/release.sh 0.1.1 [notes.md]` bumps the version, runs the tests, builds the APK signed with the local
 release key (`key.properties`, gitignored; the keystore lives outside the repo), checks the signature, tags,
 pushes and creates the GitHub release. CI (`.github/workflows/ci.yml`) tests and builds every push; the tag's
 `release.yml` re-checks the build and would publish by itself only if signing secrets were configured.
+
+F-Droid builds each tag itself and ships our signed APK only if the two are identical: see
+[docs/fdroid/README.md](docs/fdroid/README.md).
 
 ## Licence
 

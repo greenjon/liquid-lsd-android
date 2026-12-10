@@ -31,6 +31,10 @@ android {
         }
     }
 
+    // Kept to one bare name on the signingConfig line below: F-Droid's build deletes the signingConfigs block and
+    // that line (fdroidserver matches `signingConfig = <no spaces>`), and then this is null and its build unsigned.
+    val releaseSigning = signingConfigs.findByName("release")?.takeIf { it.storeFile != null }
+
     defaultConfig {
         applicationId = "lsd.liquid"
         // 29: capturing other apps' audio (AudioPlaybackCapture) needs Android 10.
@@ -50,7 +54,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.getByName("release").takeIf { it.storeFile != null }
+            signingConfig = releaseSigning
         }
     }
 

@@ -1,0 +1,24 @@
+Liquid LSD turns your phone into a VJ rig: full-screen, audio-reactive visuals that move with the music.
+
+<b>Sound in</b>
+<ul>
+<li><b>Microphone</b>: point the phone at the speakers.</li>
+<li><b>Phone audio</b>: react to whatever the phone itself is playing (Android asks your OK each time). Apps that block capture come through as silence.</li>
+</ul>
+The sound is analysed on the phone only. It is never recorded or sent anywhere.
+
+<b>Picture out</b>
+<ul>
+<li>Plug in a USB-C/HDMI display (phones with DisplayPort over USB-C) or connect a wireless display: the visuals move there and keep running while the phone shows the controls.</li>
+</ul>
+
+<b>Control as much or as little as you like</b>
+<ul>
+<li>It works out of the box: open it and the visuals start.</li>
+<li>Tap to pick scenes, effects and backgrounds, or leave it on autopilot.</li>
+<li>Follows live broadcasts from the Liquid LSD desktop app.</li>
+</ul>
+
+The visuals are the same engine as the Liquid LSD desktop app and the web TV at spaz.org/tv. New scenes arrive as signed content updates from spaz.org; the app also works offline with the scenes it ships with.
+
+Free software under the GPL-3.0.

@@ -1,0 +1,29 @@
+Categories:
+  - Multimedia
+License: GPL-3.0-only
+AuthorName: greenjon
+WebSite: https://liquid-lsd.greenjon.com
+SourceCode: https://github.com/greenjon/liquid-lsd-android
+IssueTracker: https://github.com/greenjon/liquid-lsd-android/issues
+Changelog: https://github.com/greenjon/liquid-lsd-android/releases
+
+AutoName: Liquid LSD
+
+RepoType: git
+Repo: https://github.com/greenjon/liquid-lsd-android.git
+Binaries: https://github.com/greenjon/liquid-lsd-android/releases/download/v%v/liquid-lsd-v%v.apk
+
+Builds:
+  - versionName: 0.1.2
+    versionCode: 3
+    commit: TBD-after-release
+    subdir: app
+    gradle:
+      - yes
+
+AllowedAPKSigningKeys: 50e9d7c99cd61b6da04e6c6bd2710e5e61e5c49a31cc4d863387562ebd9f8011
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9.]+$
+CurrentVersion: 0.1.2
+CurrentVersionCode: 3

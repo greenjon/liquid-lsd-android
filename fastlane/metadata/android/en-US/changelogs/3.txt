@@ -1,0 +1,2 @@
+- Latest visuals from Liquid LSD, including new scenes.
+- Builds are now reproducible, ready for F-Droid.
